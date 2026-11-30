@@ -181,3 +181,11 @@ MIT — see [LICENSE](LICENSE).
 - A2A integration: [docs.algovoi.co.uk/protocols/a2a](https://docs.algovoi.co.uk/protocols/a2a)
 - ElizaOS: [elizaos.ai](https://elizaos.ai)
 - Plugin registry: [docs.elizaos.ai/plugins](https://docs.elizaos.ai/plugins)
+
+## Related
+
+<!-- related:begin -->
+- [`AlgoVoi-MCP-Server`](https://github.com/chopmob-cloud/AlgoVoi-MCP-Server): the MCP server exposing payment tools to Claude, Cursor and Windsurf
+- [`algovoi-a2a-glink`](https://github.com/chopmob-cloud/algovoi-a2a-glink): the gibberlink and A2A reference implementation
+- [`algovoi-platform`](https://github.com/chopmob-cloud/algovoi-platform): the payment rails and verifiable compliance estate
+<!-- related:end -->
