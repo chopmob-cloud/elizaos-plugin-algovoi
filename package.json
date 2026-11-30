@@ -64,7 +64,7 @@
     "stablecoin",
     "usdc"
   ],
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "AlgoVoi <support@algovoi.co.uk>",
   "homepage": "https://algovoi.co.uk",
   "repository": "github:chopmob-cloud/elizaos-plugin-algovoi",
